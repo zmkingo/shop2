@@ -3,3 +3,4 @@ node_modules_bak_1771514171/
 .codex/
 .vscode/
 *.*bak*
+.DS_Store
