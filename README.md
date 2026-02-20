@@ -1,4 +1,4 @@
-# 自动发卡销售系统（React + Express + MySQL）
+# 自动发卡销售系统（React + Express + MySQL）vibe coding
 
 ## 1. 数据库
 执行 `/Users/zhemu/Desktop/Project/shop2/database/schema.sql` 初始化表结构。
