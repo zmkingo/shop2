@@ -1,0 +1,2 @@
+ALTER TABLE products
+  ADD COLUMN tag VARCHAR(50) DEFAULT NULL COMMENT '商品标签，如热卖/新品' AFTER name;

@@ -1,0 +1,2 @@
+ALTER TABLE products
+  ADD COLUMN image_url VARCHAR(512) DEFAULT NULL COMMENT '商品展示图 URL' AFTER tag;
